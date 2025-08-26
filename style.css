@@ -407,6 +407,9 @@ section:not(:first-of-type) {
 
 /* موبايل (شاشات صغيرة أقل من 768px) */
 @media (max-width: 767px) {
+    .scroll-btn {
+            display: none;
+        }
     section {
         min-height: auto;
         padding: 40px 0;
